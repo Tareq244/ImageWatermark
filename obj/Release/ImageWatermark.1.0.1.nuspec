@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ImageWatermark</id>
+    <version>1.0.1</version>
+    <authors>Tareq</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <description>A specialized library for GS1 Jordan to add automatic watermarks to product images.</description>
+    <tags>watermark, image, imagesharp, tareq, gs1</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="SixLabors.ImageSharp" version="3.1.11" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\bin\Release\net9.0\ImageWatermark.dll" target="lib\net9.0\ImageWatermark.dll" />
+    <file src="C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\README.md" target="\README.md" />
+  </files>
+</package>

@@ -1,0 +1,12 @@
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\bin\Release\net8.0\ImageWatermark.deps.json
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\bin\Release\net8.0\ImageWatermark.dll
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\bin\Release\net8.0\ImageWatermark.pdb
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.csproj.AssemblyReference.cache
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.AssemblyInfoInputs.cache
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.AssemblyInfo.cs
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.csproj.CoreCompileInputs.cache
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.dll
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\refint\ImageWatermark.dll
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ImageWatermark.pdb
+C:\Users\tareq\Desktop\nuget packages\ImageWatermarkSolution\ImageWatermark\obj\Release\net8.0\ref\ImageWatermark.dll
